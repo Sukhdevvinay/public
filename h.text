@@ -1,0 +1,17 @@
+1. git --version
+2. git config --global user.name "Sukdevvinay"
+3. git config --global user.email "sukdevvinay9693@gmail.com"
+
+4. cd folder -> to move to that folder location
+5. ls : to check what is in this folder location of that on which location now git is working or focusing
+6. ls -a : to show all folder , files including hidden on that path
+7.  git init : to intilize the git , now git will track our folder location properties , it also create .git file in our folder
+
+8. git status : to show what is git is tracking means how many files will be tracked
+
+9. git add file1 file2 file 3 : to add in the git , so that it will be tracked
+
+10. for multiple file adding :
+git add . : add all files and folder in public folder
+
+11. git rm --cached filename : to untracked the file or to remove from git track
