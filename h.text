@@ -21,3 +21,7 @@ git add . : add all files and folder in public folder
 13. git reset filname : to undo commit of that file
 
 14. git log : this will give our work history
+
+15. git log --onelien : to see history in short words
+
+16. git branch : to show how many branches in my repo
